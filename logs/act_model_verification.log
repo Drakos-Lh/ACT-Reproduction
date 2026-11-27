@@ -1,0 +1,79 @@
+============================================================
+ACT Model Verification
+============================================================
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+
+[1/5] Loading demonstration dataset...
+
+Data from: ~/robot_learning/datasets/transfer_cube_baseline
+
+Image: (1, 1, 3, 480, 640)
+Qpos: (1, 14)
+Action: (1, 400, 14)
+Padding mask: (1, 400)
+
+[2/5] Building original ACT model...
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet18_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet18_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to ~/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+
+  0%|          | 0.00/44.7M [00:00<?, ?B/s]
+  4%|▍         | 1.72M/44.7M [00:00<00:02, 18.0MB/s]
+  8%|▊         | 3.61M/44.7M [00:00<00:02, 18.0MB/s]
+ 17%|█▋        | 7.47M/44.7M [00:00<00:01, 27.9MB/s]
+ 23%|██▎       | 10.2M/44.7M [00:00<00:01, 28.0MB/s]
+ 29%|██▉       | 12.9M/44.7M [00:00<00:01, 26.1MB/s]
+ 34%|███▍      | 15.4M/44.7M [00:00<00:01, 17.6MB/s]
+ 39%|███▉      | 17.4M/44.7M [00:00<00:01, 17.7MB/s]
+ 45%|████▌     | 20.3M/44.7M [00:01<00:01, 20.6MB/s]
+ 50%|█████     | 22.5M/44.7M [00:01<00:01, 17.7MB/s]
+ 56%|█████▌    | 25.1M/44.7M [00:01<00:01, 20.0MB/s]
+ 61%|██████    | 27.2M/44.7M [00:01<00:01, 17.9MB/s]
+ 65%|██████▌   | 29.1M/44.7M [00:01<00:01, 16.1MB/s]
+ 69%|██████▉   | 30.8M/44.7M [00:01<00:00, 16.2MB/s]
+ 73%|███████▎  | 32.4M/44.7M [00:01<00:00, 15.7MB/s]
+ 76%|███████▌  | 34.0M/44.7M [00:01<00:00, 15.0MB/s]
+ 79%|███████▉  | 35.5M/44.7M [00:02<00:00, 14.6MB/s]
+ 83%|████████▎ | 36.9M/44.7M [00:02<00:00, 14.5MB/s]
+ 86%|████████▌ | 38.3M/44.7M [00:02<00:00, 14.3MB/s]
+ 89%|████████▉ | 39.7M/44.7M [00:02<00:00, 14.1MB/s]
+ 92%|█████████▏| 41.0M/44.7M [00:02<00:00, 14.0MB/s]
+ 95%|█████████▍| 42.4M/44.7M [00:02<00:00, 14.0MB/s]
+ 98%|█████████▊| 43.7M/44.7M [00:02<00:00, 13.9MB/s]
+100%|██████████| 44.7M/44.7M [00:02<00:00, 17.0MB/s]
+number of parameters: 83.92M
+KL Weight 10
+Total parameters: 83,923,087
+Trainable parameters: 83,923,087
+Parameter count (M): 83.923087
+CVAE latent dimension: 32
+Action queries: 100
+Optimizer: AdamW
+
+[3/5] Testing supervised forward pass...
+l1: 1.070175
+kl: 5.440605
+loss: 55.476227
+L1 loss: PASS
+KL loss: PASS
+Combined loss: PASS
+
+[4/5] Testing inference forward pass...
+Predicted action shape: (1, 100, 14)
+Predicted action range: -1.2184258699417114 1.212386965751648
+Action chunk prediction: PASS
+
+[5/5] GPU memory report...
+Allocated memory: 333.20 MiB
+Reserved memory: 442.00 MiB
+Peak allocated memory: 394.49 MiB
+
+============================================================
+ACT model construction: PASS
+Supervised forward pass: PASS
+Loss computation: PASS
+Inference forward pass: PASS
+ACT model verification: PASS
+============================================================

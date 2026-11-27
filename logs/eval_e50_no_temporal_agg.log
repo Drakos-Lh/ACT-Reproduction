@@ -1,0 +1,174 @@
+ACT repository: ~/robot_learning/act
+Dataset directory: ~/robot_learning/datasets/transfer_cube_baseline
+Dataset files: PASS
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet18_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet18_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+number of parameters: 83.92M
+KL Weight 10
+<All keys matched successfully>
+Loaded: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/policy_best.ckpt
+Rollout 0
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video0.mp4
+Rollout 1
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video1.mp4
+Rollout 2
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video2.mp4
+Rollout 3
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video3.mp4
+Rollout 4
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video4.mp4
+Rollout 5
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video5.mp4
+Rollout 6
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video6.mp4
+Rollout 7
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video7.mp4
+Rollout 8
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video8.mp4
+Rollout 9
+episode_return=1, episode_highest_reward=1, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video9.mp4
+Rollout 10
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video10.mp4
+Rollout 11
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video11.mp4
+Rollout 12
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video12.mp4
+Rollout 13
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video13.mp4
+Rollout 14
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video14.mp4
+Rollout 15
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video15.mp4
+Rollout 16
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video16.mp4
+Rollout 17
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video17.mp4
+Rollout 18
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video18.mp4
+Rollout 19
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video19.mp4
+Rollout 20
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video20.mp4
+Rollout 21
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video21.mp4
+Rollout 22
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video22.mp4
+Rollout 23
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video23.mp4
+Rollout 24
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video24.mp4
+Rollout 25
+episode_return=2, episode_highest_reward=1, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video25.mp4
+Rollout 26
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video26.mp4
+Rollout 27
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video27.mp4
+Rollout 28
+episode_return=1, episode_highest_reward=1, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video28.mp4
+Rollout 29
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video29.mp4
+Rollout 30
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video30.mp4
+Rollout 31
+episode_return=1, episode_highest_reward=1, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video31.mp4
+Rollout 32
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video32.mp4
+Rollout 33
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video33.mp4
+Rollout 34
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video34.mp4
+Rollout 35
+episode_return=1, episode_highest_reward=1, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video35.mp4
+Rollout 36
+episode_return=2, episode_highest_reward=2, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video36.mp4
+Rollout 37
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video37.mp4
+Rollout 38
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video38.mp4
+Rollout 39
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video39.mp4
+Rollout 40
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video40.mp4
+Rollout 41
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video41.mp4
+Rollout 42
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video42.mp4
+Rollout 43
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video43.mp4
+Rollout 44
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video44.mp4
+Rollout 45
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video45.mp4
+Rollout 46
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video46.mp4
+Rollout 47
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video47.mp4
+Rollout 48
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video48.mp4
+Rollout 49
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/no_temporal_agg/video49.mp4
+
+Success rate: 0.0
+Average return: 0.16
+
+Reward >= 0: 50/50 = 100.0%
+Reward >= 1: 6/50 = 12.0%
+Reward >= 2: 1/50 = 2.0%
+Reward >= 3: 0/50 = 0.0%
+Reward >= 4: 0/50 = 0.0%
+
+policy_best.ckpt: success_rate=0.0 avg_return=0.16
+
+Elapsed time: 608.35 seconds

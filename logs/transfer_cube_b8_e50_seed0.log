@@ -1,0 +1,371 @@
+ACT repository: ~/robot_learning/act
+Dataset directory: ~/robot_learning/datasets/transfer_cube_baseline
+Dataset files: PASS
+
+Data from: ~/robot_learning/datasets/transfer_cube_baseline
+
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet18_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet18_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+number of parameters: 83.92M
+KL Weight 10
+
+  0%|          | 0/50 [00:00<?, ?it/s]
+Epoch 0
+Val loss:   65.92770
+l1: 0.942 kl: 6.499 loss: 65.928 
+Train loss: 48.35701
+l1: 0.674 kl: 4.768 loss: 48.357 
+Saved plots to ~/robot_learning/checkpoints/transfer_cube_b8_e50_seed0
+
+  2%|▏         | 1/50 [00:05<04:39,  5.70s/it]
+Epoch 1
+Val loss:   35.27761
+l1: 0.804 kl: 3.447 loss: 35.278 
+Train loss: 23.25787
+l1: 0.515 kl: 2.274 loss: 23.258 
+
+  4%|▍         | 2/50 [00:08<03:17,  4.12s/it]
+Epoch 2
+Val loss:   14.93459
+l1: 0.359 kl: 1.458 loss: 14.935 
+Train loss: 18.96392
+l1: 0.651 kl: 1.831 loss: 18.964 
+
+  6%|▌         | 3/50 [00:11<02:50,  3.63s/it]
+Epoch 3
+Val loss:   14.07590
+l1: 0.623 kl: 1.345 loss: 14.076 
+Train loss: 12.85063
+l1: 0.604 kl: 1.225 loss: 12.851 
+
+  8%|▊         | 4/50 [00:14<02:36,  3.40s/it]
+Epoch 4
+Val loss:   6.64135
+l1: 0.346 kl: 0.629 loss: 6.641 
+Train loss: 9.23452
+l1: 0.520 kl: 0.871 loss: 9.235 
+
+ 10%|█         | 5/50 [00:17<02:27,  3.27s/it]
+Epoch 5
+Val loss:   3.82722
+l1: 0.362 kl: 0.346 loss: 3.827 
+Train loss: 7.75035
+l1: 0.553 kl: 0.720 loss: 7.750 
+
+ 12%|█▏        | 6/50 [00:20<02:20,  3.20s/it]
+Epoch 6
+Val loss:   4.13294
+l1: 0.373 kl: 0.376 loss: 4.133 
+Train loss: 6.47709
+l1: 0.499 kl: 0.598 loss: 6.477 
+
+ 14%|█▍        | 7/50 [00:23<02:15,  3.16s/it]
+Epoch 7
+Val loss:   3.72441
+l1: 0.446 kl: 0.328 loss: 3.724 
+Train loss: 5.56910
+l1: 0.442 kl: 0.513 loss: 5.569 
+
+ 16%|█▌        | 8/50 [00:27<02:11,  3.13s/it]
+Epoch 8
+Val loss:   1.98299
+l1: 0.333 kl: 0.165 loss: 1.983 
+Train loss: 4.89123
+l1: 0.417 kl: 0.447 loss: 4.891 
+
+ 18%|█▊        | 9/50 [00:30<02:07,  3.11s/it]
+Epoch 9
+Val loss:   1.50614
+l1: 0.319 kl: 0.119 loss: 1.506 
+Train loss: 4.90505
+l1: 0.447 kl: 0.446 loss: 4.905 
+
+ 20%|██        | 10/50 [00:33<02:04,  3.10s/it]
+Epoch 10
+Val loss:   1.61087
+l1: 0.369 kl: 0.124 loss: 1.611 
+Train loss: 4.90788
+l1: 0.416 kl: 0.449 loss: 4.908 
+
+ 22%|██▏       | 11/50 [00:36<02:00,  3.10s/it]
+Epoch 11
+Val loss:   1.89360
+l1: 0.547 kl: 0.135 loss: 1.894 
+Train loss: 4.45618
+l1: 0.391 kl: 0.407 loss: 4.456 
+
+ 24%|██▍       | 12/50 [00:39<01:57,  3.09s/it]
+Epoch 12
+Val loss:   1.09982
+l1: 0.337 kl: 0.076 loss: 1.100 
+Train loss: 4.29145
+l1: 0.407 kl: 0.388 loss: 4.291 
+
+ 26%|██▌       | 13/50 [00:42<01:54,  3.10s/it]
+Epoch 13
+Val loss:   0.78327
+l1: 0.247 kl: 0.054 loss: 0.783 
+Train loss: 4.27575
+l1: 0.415 kl: 0.386 loss: 4.276 
+
+ 28%|██▊       | 14/50 [00:45<01:51,  3.10s/it]
+Epoch 14
+Val loss:   1.39455
+l1: 0.346 kl: 0.105 loss: 1.395 
+Train loss: 4.07984
+l1: 0.426 kl: 0.365 loss: 4.080 
+
+ 30%|███       | 15/50 [00:48<01:48,  3.10s/it]
+Epoch 15
+Val loss:   1.36059
+l1: 0.463 kl: 0.090 loss: 1.361 
+Train loss: 4.07017
+l1: 0.376 kl: 0.369 loss: 4.070 
+
+ 32%|███▏      | 16/50 [00:51<01:45,  3.10s/it]
+Epoch 16
+Val loss:   1.06299
+l1: 0.422 kl: 0.064 loss: 1.063 
+Train loss: 4.13995
+l1: 0.360 kl: 0.378 loss: 4.140 
+
+ 34%|███▍      | 17/50 [00:54<01:42,  3.11s/it]
+Epoch 17
+Val loss:   1.10245
+l1: 0.324 kl: 0.078 loss: 1.102 
+Train loss: 4.05283
+l1: 0.405 kl: 0.365 loss: 4.053 
+
+ 36%|███▌      | 18/50 [00:58<01:39,  3.11s/it]
+Epoch 18
+Val loss:   1.33433
+l1: 0.394 kl: 0.094 loss: 1.334 
+Train loss: 3.91344
+l1: 0.421 kl: 0.349 loss: 3.913 
+
+ 38%|███▊      | 19/50 [01:01<01:36,  3.11s/it]
+Epoch 19
+Val loss:   0.94455
+l1: 0.262 kl: 0.068 loss: 0.945 
+Train loss: 3.83105
+l1: 0.341 kl: 0.349 loss: 3.831 
+
+ 40%|████      | 20/50 [01:04<01:33,  3.11s/it]
+Epoch 20
+Val loss:   1.07205
+l1: 0.274 kl: 0.080 loss: 1.072 
+Train loss: 3.91194
+l1: 0.343 kl: 0.357 loss: 3.912 
+
+ 42%|████▏     | 21/50 [01:07<01:30,  3.12s/it]
+Epoch 21
+Val loss:   1.11362
+l1: 0.443 kl: 0.067 loss: 1.114 
+Train loss: 3.95301
+l1: 0.374 kl: 0.358 loss: 3.953 
+
+ 44%|████▍     | 22/50 [01:10<01:27,  3.12s/it]
+Epoch 22
+Val loss:   0.70849
+l1: 0.308 kl: 0.040 loss: 0.708 
+Train loss: 3.73572
+l1: 0.420 kl: 0.332 loss: 3.736 
+
+ 46%|████▌     | 23/50 [01:13<01:24,  3.12s/it]
+Epoch 23
+Val loss:   0.82053
+l1: 0.240 kl: 0.058 loss: 0.821 
+Train loss: 4.02142
+l1: 0.401 kl: 0.362 loss: 4.021 
+
+ 48%|████▊     | 24/50 [01:16<01:20,  3.11s/it]
+Epoch 24
+Val loss:   0.88999
+l1: 0.367 kl: 0.052 loss: 0.890 
+Train loss: 3.90520
+l1: 0.405 kl: 0.350 loss: 3.905 
+
+ 50%|█████     | 25/50 [01:19<01:17,  3.11s/it]
+Epoch 25
+Val loss:   0.64167
+l1: 0.218 kl: 0.042 loss: 0.642 
+Train loss: 3.65058
+l1: 0.382 kl: 0.327 loss: 3.651 
+
+ 52%|█████▏    | 26/50 [01:22<01:14,  3.12s/it]
+Epoch 26
+Val loss:   1.35852
+l1: 0.350 kl: 0.101 loss: 1.359 
+Train loss: 3.76740
+l1: 0.416 kl: 0.335 loss: 3.767 
+
+ 54%|█████▍    | 27/50 [01:26<01:11,  3.12s/it]
+Epoch 27
+Val loss:   0.75097
+l1: 0.293 kl: 0.046 loss: 0.751 
+Train loss: 3.61562
+l1: 0.394 kl: 0.322 loss: 3.616 
+
+ 56%|█████▌    | 28/50 [01:29<01:08,  3.11s/it]
+Epoch 28
+Val loss:   0.90337
+l1: 0.325 kl: 0.058 loss: 0.903 
+Train loss: 3.47350
+l1: 0.321 kl: 0.315 loss: 3.474 
+
+ 58%|█████▊    | 29/50 [01:32<01:05,  3.12s/it]
+Epoch 29
+Val loss:   0.58842
+l1: 0.196 kl: 0.039 loss: 0.588 
+Train loss: 3.79148
+l1: 0.354 kl: 0.344 loss: 3.791 
+
+ 60%|██████    | 30/50 [01:35<01:02,  3.13s/it]
+Epoch 30
+Val loss:   0.66300
+l1: 0.293 kl: 0.037 loss: 0.663 
+Train loss: 3.51935
+l1: 0.325 kl: 0.319 loss: 3.519 
+
+ 62%|██████▏   | 31/50 [01:38<00:59,  3.14s/it]
+Epoch 31
+Val loss:   0.82559
+l1: 0.331 kl: 0.049 loss: 0.826 
+Train loss: 3.53756
+l1: 0.375 kl: 0.316 loss: 3.538 
+
+ 64%|██████▍   | 32/50 [01:41<00:56,  3.14s/it]
+Epoch 32
+Val loss:   0.76190
+l1: 0.309 kl: 0.045 loss: 0.762 
+Train loss: 3.51862
+l1: 0.346 kl: 0.317 loss: 3.519 
+
+ 66%|██████▌   | 33/50 [01:44<00:53,  3.15s/it]
+Epoch 33
+Val loss:   0.61062
+l1: 0.146 kl: 0.047 loss: 0.611 
+Train loss: 3.59366
+l1: 0.287 kl: 0.331 loss: 3.594 
+
+ 68%|██████▊   | 34/50 [01:48<00:50,  3.15s/it]
+Epoch 34
+Val loss:   0.90986
+l1: 0.287 kl: 0.062 loss: 0.910 
+Train loss: 3.35108
+l1: 0.327 kl: 0.302 loss: 3.351 
+
+ 70%|███████   | 35/50 [01:51<00:47,  3.15s/it]
+Epoch 35
+Val loss:   0.85883
+l1: 0.450 kl: 0.041 loss: 0.859 
+Train loss: 3.25093
+l1: 0.335 kl: 0.292 loss: 3.251 
+
+ 72%|███████▏  | 36/50 [01:54<00:44,  3.16s/it]
+Epoch 36
+Val loss:   0.82194
+l1: 0.417 kl: 0.041 loss: 0.822 
+Train loss: 3.32932
+l1: 0.332 kl: 0.300 loss: 3.329 
+
+ 74%|███████▍  | 37/50 [01:57<00:40,  3.15s/it]
+Epoch 37
+Val loss:   0.69130
+l1: 0.368 kl: 0.032 loss: 0.691 
+Train loss: 3.32238
+l1: 0.357 kl: 0.297 loss: 3.322 
+
+ 76%|███████▌  | 38/50 [02:00<00:37,  3.15s/it]
+Epoch 38
+Val loss:   0.51644
+l1: 0.263 kl: 0.025 loss: 0.516 
+Train loss: 3.35241
+l1: 0.337 kl: 0.301 loss: 3.352 
+
+ 78%|███████▊  | 39/50 [02:03<00:34,  3.16s/it]
+Epoch 39
+Val loss:   0.40518
+l1: 0.214 kl: 0.019 loss: 0.405 
+Train loss: 3.22280
+l1: 0.353 kl: 0.287 loss: 3.223 
+
+ 80%|████████  | 40/50 [02:07<00:31,  3.16s/it]
+Epoch 40
+Val loss:   0.43344
+l1: 0.191 kl: 0.024 loss: 0.433 
+Train loss: 3.18136
+l1: 0.291 kl: 0.289 loss: 3.181 
+
+ 82%|████████▏ | 41/50 [02:10<00:28,  3.15s/it]
+Epoch 41
+Val loss:   0.48079
+l1: 0.196 kl: 0.028 loss: 0.481 
+Train loss: 3.07859
+l1: 0.360 kl: 0.272 loss: 3.079 
+
+ 84%|████████▍ | 42/50 [02:13<00:25,  3.15s/it]
+Epoch 42
+Val loss:   0.89059
+l1: 0.211 kl: 0.068 loss: 0.891 
+Train loss: 3.32336
+l1: 0.280 kl: 0.304 loss: 3.323 
+
+ 86%|████████▌ | 43/50 [02:16<00:22,  3.15s/it]
+Epoch 43
+Val loss:   0.42949
+l1: 0.216 kl: 0.021 loss: 0.429 
+Train loss: 3.18579
+l1: 0.312 kl: 0.287 loss: 3.186 
+
+ 88%|████████▊ | 44/50 [02:19<00:18,  3.15s/it]
+Epoch 44
+Val loss:   0.48927
+l1: 0.189 kl: 0.030 loss: 0.489 
+Train loss: 3.17196
+l1: 0.308 kl: 0.286 loss: 3.172 
+
+ 90%|█████████ | 45/50 [02:22<00:15,  3.15s/it]
+Epoch 45
+Val loss:   0.80429
+l1: 0.420 kl: 0.038 loss: 0.804 
+Train loss: 3.21346
+l1: 0.309 kl: 0.290 loss: 3.213 
+
+ 92%|█████████▏| 46/50 [02:25<00:12,  3.15s/it]
+Epoch 46
+Val loss:   0.44008
+l1: 0.205 kl: 0.023 loss: 0.440 
+Train loss: 3.21784
+l1: 0.250 kl: 0.297 loss: 3.218 
+
+ 94%|█████████▍| 47/50 [02:29<00:09,  3.15s/it]
+Epoch 47
+Val loss:   0.50488
+l1: 0.278 kl: 0.023 loss: 0.505 
+Train loss: 3.09549
+l1: 0.356 kl: 0.274 loss: 3.095 
+
+ 96%|█████████▌| 48/50 [02:32<00:06,  3.15s/it]
+Epoch 48
+Val loss:   0.47674
+l1: 0.219 kl: 0.026 loss: 0.477 
+Train loss: 3.18634
+l1: 0.306 kl: 0.288 loss: 3.186 
+
+ 98%|█████████▊| 49/50 [02:35<00:03,  3.15s/it]
+Epoch 49
+Val loss:   0.58694
+l1: 0.208 kl: 0.038 loss: 0.587 
+Train loss: 3.22131
+l1: 0.328 kl: 0.289 loss: 3.221 
+
+100%|██████████| 50/50 [02:38<00:00,  3.15s/it]
+100%|██████████| 50/50 [02:38<00:00,  3.17s/it]
+Training finished:
+Seed 0, val loss 0.405183 at epoch 39
+Saved plots to ~/robot_learning/checkpoints/transfer_cube_b8_e50_seed0
+Best ckpt, val loss 0.405183 @ epoch39
+Elapsed time: 166.14 seconds

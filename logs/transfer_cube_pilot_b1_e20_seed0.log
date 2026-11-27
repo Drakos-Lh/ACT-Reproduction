@@ -1,0 +1,160 @@
+ACT repository: ~/robot_learning/act
+Dataset directory: ~/robot_learning/datasets/transfer_cube_baseline
+Dataset files: PASS
+
+Data from: ~/robot_learning/datasets/transfer_cube_baseline
+
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet18_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet18_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+number of parameters: 83.92M
+KL Weight 10
+
+  0%|          | 0/20 [00:00<?, ?it/s]
+Epoch 0
+Val loss:   69.61143
+l1: 0.955 kl: 6.866 loss: 69.611 
+Train loss: 23.93298
+l1: 0.560 kl: 2.337 loss: 23.933 
+Saved plots to ~/robot_learning/checkpoints/transfer_cube_pilot_b1_e20_seed0
+
+  5%|▌         | 1/20 [00:06<01:55,  6.08s/it]
+Epoch 1
+Val loss:   10.72992
+l1: 0.637 kl: 1.009 loss: 10.730 
+Train loss: 7.69316
+l1: 0.476 kl: 0.722 loss: 7.693 
+
+ 10%|█         | 2/20 [00:11<01:39,  5.52s/it]
+Epoch 2
+Val loss:   3.68824
+l1: 0.440 kl: 0.325 loss: 3.688 
+Train loss: 6.30342
+l1: 0.588 kl: 0.571 loss: 6.303 
+
+ 15%|█▌        | 3/20 [00:16<01:31,  5.36s/it]
+Epoch 3
+Val loss:   2.01062
+l1: 0.457 kl: 0.155 loss: 2.011 
+Train loss: 5.15708
+l1: 0.475 kl: 0.468 loss: 5.157 
+
+ 20%|██        | 4/20 [00:21<01:24,  5.29s/it]
+Epoch 4
+Val loss:   1.74978
+l1: 0.371 kl: 0.138 loss: 1.750 
+Train loss: 4.53652
+l1: 0.395 kl: 0.414 loss: 4.537 
+
+ 25%|██▌       | 5/20 [00:26<01:18,  5.26s/it]
+Epoch 5
+Val loss:   1.40008
+l1: 0.298 kl: 0.110 loss: 1.400 
+Train loss: 4.60270
+l1: 0.436 kl: 0.417 loss: 4.603 
+
+ 30%|███       | 6/20 [00:31<01:13,  5.25s/it]
+Epoch 6
+Val loss:   1.42371
+l1: 0.282 kl: 0.114 loss: 1.424 
+Train loss: 4.32614
+l1: 0.387 kl: 0.394 loss: 4.326 
+
+ 35%|███▌      | 7/20 [00:37<01:08,  5.25s/it]
+Epoch 7
+Val loss:   1.87816
+l1: 0.244 kl: 0.163 loss: 1.878 
+Train loss: 4.11997
+l1: 0.339 kl: 0.378 loss: 4.120 
+
+ 40%|████      | 8/20 [00:42<01:02,  5.25s/it]
+Epoch 8
+Val loss:   1.17411
+l1: 0.314 kl: 0.086 loss: 1.174 
+Train loss: 4.09054
+l1: 0.326 kl: 0.376 loss: 4.091 
+
+ 45%|████▌     | 9/20 [00:47<00:57,  5.26s/it]
+Epoch 9
+Val loss:   1.43498
+l1: 0.289 kl: 0.115 loss: 1.435 
+Train loss: 3.95228
+l1: 0.377 kl: 0.358 loss: 3.952 
+
+ 50%|█████     | 10/20 [00:53<00:52,  5.27s/it]
+Epoch 10
+Val loss:   0.91475
+l1: 0.285 kl: 0.063 loss: 0.915 
+Train loss: 4.09332
+l1: 0.353 kl: 0.374 loss: 4.093 
+
+ 55%|█████▌    | 11/20 [00:58<00:47,  5.27s/it]
+Epoch 11
+Val loss:   1.40830
+l1: 0.384 kl: 0.102 loss: 1.408 
+Train loss: 3.37733
+l1: 0.344 kl: 0.303 loss: 3.377 
+
+ 60%|██████    | 12/20 [01:03<00:42,  5.27s/it]
+Epoch 12
+Val loss:   1.30163
+l1: 0.391 kl: 0.091 loss: 1.302 
+Train loss: 3.80268
+l1: 0.355 kl: 0.345 loss: 3.803 
+
+ 65%|██████▌   | 13/20 [01:08<00:36,  5.28s/it]
+Epoch 13
+Val loss:   1.23882
+l1: 0.229 kl: 0.101 loss: 1.239 
+Train loss: 3.47729
+l1: 0.362 kl: 0.312 loss: 3.477 
+
+ 70%|███████   | 14/20 [01:14<00:31,  5.29s/it]
+Epoch 14
+Val loss:   1.15430
+l1: 0.291 kl: 0.086 loss: 1.154 
+Train loss: 3.48080
+l1: 0.374 kl: 0.311 loss: 3.481 
+
+ 75%|███████▌  | 15/20 [01:19<00:26,  5.29s/it]
+Epoch 15
+Val loss:   1.18754
+l1: 0.378 kl: 0.081 loss: 1.188 
+Train loss: 3.69365
+l1: 0.313 kl: 0.338 loss: 3.694 
+
+ 80%|████████  | 16/20 [01:24<00:21,  5.30s/it]
+Epoch 16
+Val loss:   1.32961
+l1: 0.358 kl: 0.097 loss: 1.330 
+Train loss: 3.48344
+l1: 0.325 kl: 0.316 loss: 3.483 
+
+ 85%|████████▌ | 17/20 [01:30<00:15,  5.31s/it]
+Epoch 17
+Val loss:   0.99177
+l1: 0.289 kl: 0.070 loss: 0.992 
+Train loss: 3.35958
+l1: 0.368 kl: 0.299 loss: 3.360 
+
+ 90%|█████████ | 18/20 [01:35<00:10,  5.31s/it]
+Epoch 18
+Val loss:   1.11360
+l1: 0.389 kl: 0.072 loss: 1.114 
+Train loss: 3.27702
+l1: 0.386 kl: 0.289 loss: 3.277 
+
+ 95%|█████████▌| 19/20 [01:40<00:05,  5.31s/it]
+Epoch 19
+Val loss:   0.94416
+l1: 0.247 kl: 0.070 loss: 0.944 
+Train loss: 3.23313
+l1: 0.308 kl: 0.293 loss: 3.233 
+
+100%|██████████| 20/20 [01:46<00:00,  5.31s/it]
+100%|██████████| 20/20 [01:46<00:00,  5.31s/it]
+Training finished:
+Seed 0, val loss 0.914746 at epoch 10
+Saved plots to ~/robot_learning/checkpoints/transfer_cube_pilot_b1_e20_seed0
+Best ckpt, val loss 0.914746 @ epoch10

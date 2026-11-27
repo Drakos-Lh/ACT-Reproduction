@@ -1,0 +1,50 @@
+ACT repository: ~/robot_learning/act
+Dataset directory: ~/robot_learning/datasets/transfer_cube_baseline
+Dataset files: PASS
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+~/miniforge3/envs/act/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet18_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet18_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+number of parameters: 83.92M
+KL Weight 10
+<All keys matched successfully>
+Loaded: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/policy_best.ckpt
+Rollout 0
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video0.mp4
+Rollout 1
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video1.mp4
+Rollout 2
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video2.mp4
+Rollout 3
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video3.mp4
+Rollout 4
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video4.mp4
+Rollout 5
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video5.mp4
+Rollout 6
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video6.mp4
+Rollout 7
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video7.mp4
+Rollout 8
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video8.mp4
+Rollout 9
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video9.mp4
+Rollout 10
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video10.mp4
+Rollout 11
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video11.mp4
+Rollout 12
+episode_return=0, episode_highest_reward=0, env_max_reward=4, Success: False
+Saved video to: ~/robot_learning/evaluations/transfer_cube_e50/temporal_agg/video12.mp4

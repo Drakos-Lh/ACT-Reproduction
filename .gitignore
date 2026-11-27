@@ -1,0 +1,25 @@
+# Data, model weights, videos and environments are stored locally.
+datasets/
+checkpoints/
+evaluations/
+*.hdf5
+*.h5
+*.ckpt
+*.pth
+*.pt
+*.pkl
+*.mp4
+*.avi
+*.npy
+*.npz
+*.safetensors
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
